@@ -3,6 +3,8 @@
 
 This repository contains a collection of smaller Power BI dashboard projects.
 Each project focuses on interactive data exploration, KPI tracking, and business-style insights.
+ ## Dashboard Overview
+![Diamonds Dashboard](diamonds_dashboard.png)
 
 ## 📊 Project: Diamonds Dataset Dashboard
 📌 Overview
@@ -56,8 +58,6 @@ This type of analysis supports pricing strategy, inventory planning, and custome
 - Displays clarity, color, total depth, and total price
 - Supports deeper breakdown analysis
 
-  ## Dashboard Overview
-![Diamonds Dashboard](diamonds_dashboard.png)
 
 ## 🛠 Tools & Techniques Used
 - Power BI
